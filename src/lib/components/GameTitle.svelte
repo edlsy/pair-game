@@ -24,7 +24,7 @@
   }
 </script>
 
-<main>
+<main class="container">
   {#if $page === "title"}
     <section class="itim-regular">
       <h1>{title}</h1>
@@ -46,9 +46,16 @@
 </main>
 
 <style lang="scss">
+  main {
+    max-width: 800px;
+    // display: grid;
+    // justify-content: center;
+    // align-items: center;
+  }
   section {
+    max-width: 400px;
     h1 {
-      font-size: 16vw;
+      font-size: 5rem;
       color: #ff3e00;
       -webkit-text-stroke: 10px rgba(0, 0, 0, 0.5);
       paint-order: stroke fill;

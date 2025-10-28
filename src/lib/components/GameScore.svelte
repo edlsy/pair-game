@@ -31,9 +31,11 @@
             font-size: 3rem;
             font-weight: bold;
             margin: 5rem;
+            align-items: center;
             p {
                 margin-bottom: 1rem;
             }
+
         }
 
         .btn-group {

@@ -1,6 +1,6 @@
 import { writable } from "svelte/store";
 
-const defaultTime = 20;
+const defaultTime = 60;
 
 export const score = writable(0);
 // export const hiScore = writable(0);

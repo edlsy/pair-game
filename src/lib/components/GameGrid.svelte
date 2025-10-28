@@ -192,9 +192,9 @@
 
 </script>
 
-<button on:click={initCards}>Init Cards</button>
+<!-- <button on:click={initCards}>Init Cards</button>
 <button on:click={() => $isGameCleared = true}>Game Clear</button>
-<button on:click={() => $isGameOver = true}>Game Over</button>
+<button on:click={() => $isGameOver = true}>Game Over</button> -->
 
 <ul class="game-grid">
     {#each cards as card, i}
@@ -208,8 +208,8 @@
             }}>
                 <img src={card_data[card.id].imgUrl} alt={card_data[card.id].name} />
             </button>
-            <span style="position:absolute;">{card.id}</span>
-            <span style="position:absolute; bottom:0;">{card.matched}</span>
+            <!-- <span style="position:absolute;">{card.id}</span>
+            <span style="position:absolute; bottom:0;">{card.matched}</span> -->
         </li>
     {/each}
 </ul>
